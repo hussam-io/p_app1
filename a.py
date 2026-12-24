@@ -1,3 +1,3 @@
 print("salam")
 
-print("hello")
+print("Guten morgen")
