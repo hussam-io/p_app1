@@ -3,8 +3,9 @@ if age >= 18:
   print("You are an adult")
   print("You can vote")
   print("You have full legal rights")
-
+#____________final edit c__________________
   "a" 
   "b" 
   "c"
   "d"
+#------------------------------
